@@ -1,0 +1,14 @@
+<svg width="42" height="16" viewBox="0 0 42 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.999999 8L41 8" stroke="url(#paint0_radial_3905_3481)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 0.999999L41 8L34 15" stroke="url(#paint1_radial_3905_3481)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<radialGradient id="paint0_radial_3905_3481" cx="0" cy="0" r="1" gradientTransform="matrix(-13.7143 -0.828573 33.1429 -0.342854 29.5714 7.82857)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D5F522"/>
+<stop offset="1" stop-color="#053333"/>
+</radialGradient>
+<radialGradient id="paint1_radial_3905_3481" cx="0" cy="0" r="1" gradientTransform="matrix(-2.4 -11.6 5.8 -4.8 39 12.6)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D5F522"/>
+<stop offset="1" stop-color="#053333"/>
+</radialGradient>
+</defs>
+</svg>
